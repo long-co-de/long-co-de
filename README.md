@@ -18,8 +18,12 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://x.com/your-twitter-handle">
+<a href="https://twitter.com/longcode7">
   <img src="https://img.shields.io/badge/Twitter-1D9BF0?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/long-code-5b5123261">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/>
@@ -65,36 +69,34 @@ I specialize in designing enterprise applications, SaaS platforms, and digital i
 
 ---
 
-## 🚧 Currently Building
+## 🎯 Current Focus
 
-- 🏫 **ALRIS School Management Platform** - Enterprise education system
-- 🍔 **KwikChop** - Food delivery & e-commerce platform
-- 📊 **Multi-Company ERP** - Business management suite
-- 🤖 **AI-powered Productivity Tools**
+- Scaling **ALRIS School Management Platform**
+- Building enterprise **SaaS products**
+- Improving **system architecture**
+- Learning **AI-assisted software development**
 
 ---
 
-# ⭐ Core Technologies
+# ⭐ Tech Stack
 
 <div align="center">
 
-### Backend
-<img src="https://skillicons.dev/icons?i=laravel,php,mysql,redis"/>
+| Area | Technologies |
+|------|--------------|
+| **Backend** | Laravel, PHP |
+| **Frontend** | React, TypeScript, Inertia.js |
+| **Database** | MySQL, Redis |
+| **Infrastructure** | Linux, Nginx, Cloudflare |
+| **APIs** | REST APIs, WebSockets |
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,ts,tailwind"/>
-<img src="https://img.shields.io/badge/Inertia.js-9555E5?style=for-the-badge&logo=inertia&logoColor=white"/>
+</div>
 
-### Infrastructure & Tools
-<img src="https://skillicons.dev/icons?i=linux,nginx,git,github,docker,vscode"/>
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+<div align="center">
 
-### Core Expertise
-- REST APIs
-- VPS Deployment
-- WebSockets
-- System Architecture
-- Performance Optimization
+### 🛠️ Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=laravel,php,mysql,redis,react,ts,tailwind,linux,nginx,git,github,docker,vscode"/>
 
 </div>
 
@@ -102,7 +104,29 @@ I specialize in designing enterprise applications, SaaS platforms, and digital i
 
 # 🚀 Featured Projects
 
+## 🛒 KwikChop - Food Delivery & E-commerce Platform
+
+🔗 **Live Demo:** [test.kwikchop.com](https://test.kwikchop.com)
+
+E-commerce and food delivery platform connecting customers with vendors.
+
+**Key Features:**
+- ✅ Customer ordering system
+- ✅ Vendor dashboard
+- ✅ Product management
+- ✅ Cart & checkout
+- ✅ Order tracking
+- ✅ Delivery workflow
+- ✅ Paystack integration
+- ✅ Admin dashboard
+
+**Tech Stack:** Laravel, React, TypeScript, MySQL
+
+---
+
 ## 🏫 ALRIS School Management System
+
+🔗 **Demo:** Coming Soon
 
 Enterprise-grade education platform built with Laravel and React.
 
@@ -117,24 +141,6 @@ Enterprise-grade education platform built with Laravel and React.
 - ✅ Analytics dashboard
 
 **Tech Stack:** Laravel, React, TypeScript, MySQL
-
----
-
-## 🛒 KwikChop
-
-E-commerce and food delivery platform connecting customers with vendors.
-
-**Key Features:**
-- ✅ Customer ordering system
-- ✅ Vendor dashboard
-- ✅ Product management
-- ✅ Cart & checkout
-- ✅ Order tracking
-- ✅ Delivery workflow
-- ✅ Paystack integration
-- ✅ Admin dashboard
-
-**Tech Stack:** Laravel, React, TypeScript
 
 ---
 
@@ -226,6 +232,18 @@ Google Forms–style platform for custom form creation.
 
 ---
 
+## 🤝 Contributions
+
+I enjoy collaborating on:
+
+- Laravel
+- React
+- TypeScript
+- Open-source tools
+- Developer utilities
+
+---
+
 # 🏆 GitHub Trophies
 
 <p align="center">
@@ -269,7 +287,9 @@ Google Forms–style platform for custom form creation.
 
 📧 **Email:** emmanueloyibo74@gmail.com  
 📱 **Phone:** +234 816 802 6002  
-🌍 **GitHub:** https://github.com/long-co-de  
+🐦 **Twitter:** [@longcode7](https://twitter.com/longcode7)  
+🔗 **LinkedIn:** [long-code-5b5123261](https://www.linkedin.com/in/long-code-5b5123261)  
+🌍 **GitHub:** [long-co-de](https://github.com/long-co-de)
 
 ---
 
@@ -277,6 +297,10 @@ Google Forms–style platform for custom form creation.
 
 ### 💡 Building technology that improves operations across Africa
 
-⭐ Thanks for visiting my profile!
+### Thanks for stopping by!
+
+I'm always interested in discussing software engineering, SaaS products, and opportunities to build impactful solutions.
+
+📧 **emmanueloyibo74@gmail.com**
 
 </div>
