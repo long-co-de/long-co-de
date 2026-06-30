@@ -1,12 +1,12 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F172A,50:312E81,100:7C3AED&text=Emmanuel%20Oyibo&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%7C%20Laravel%20%7C%20React&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F172A,50:312E81,100:7C3AED&text=Emmanuel%20Oyibo&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%7C%20Enterprise%20%26%20SaaS%20Solutions&descAlignY=58&animation=fadeIn"/>
 
 <div align="center">
 
 # 👋 Hi there, I'm Emmanuel Oyibo
 
-### Full Stack Engineer building scalable software for Africa's future.
+### Building scalable software that powers businesses, education, and digital operations.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&random=false&width=700&lines=Laravel+%7C+React+%7C+TypeScript+Developer;Building+Enterprise+%26+SaaS+Solutions;Software+Architecture+%26+System+Design;Ex-CTO+at+Xuple+Invention+Hub;Passionate+about+Scalable+Infrastructure"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&random=false&width=700&lines=Laravel+%7C+React+%7C+TypeScript+Developer;Building+Enterprise+%26+SaaS+Solutions;Software+Architecture+%26+System+Design;Former+CTO+%40+Xuple+Invention+Hub;Passionate+about+Scalable+Infrastructure"/>
 
 <br/>
 
@@ -22,52 +22,79 @@
   <img src="https://img.shields.io/badge/Twitter-1D9BF0?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=long-co-de&style=for-the-badge"/>
+
+</div>
+
+---
+
+# 💼 Open to Opportunities
+
+<div align="center">
+  
+I'm currently open to:
+
+- Full Stack Engineer roles
+- Laravel Developer roles
+- React / TypeScript Developer roles
+- Remote opportunities
+- Contract & Freelance projects
+
+📧 **emmanueloyibo74@gmail.com** | 📱 **+234 816 802 6002**
+
 </div>
 
 ---
 
 # ⚡ About Me
 
-Full Stack Software Engineer from Yola, Adamawa, Nigeria, passionate about building scalable software that solves real business problems.
+Full Stack Software Engineer from **Yola, Adamawa, Nigeria**, passionate about building scalable software that solves real business problems.
 
 I specialize in designing enterprise applications, SaaS platforms, and digital infrastructure that improve how organizations operate.
 
-- 💼 **4+ years** of software development experience
-- ⚙️ Ex- Chief Technology Officer (CTO) at **Xuple Invention Hub**
+- 💻 **4+ years** of software development experience
+- ⚙️ Former Chief Technology Officer @ **Xuple Invention Hub**
 - 🌱 Currently building enterprise software and SaaS products
 - 🧠 Passionate about **Software Architecture & System Design**
 - ☁️ Interested in **Cloud Infrastructure & DevOps**
 - 🎯 **Goal:** Build technology products that improve operations across Africa
 
-My philosophy: *"Great software isn't just about writing code—it's about solving real problems, building reliable systems, and creating long-term value."*
-
-I focus on building software that is **Scalable**, **Secure**, **Maintainable**, and **User-focused**.
+> *"Great software isn't just about writing code—it's about solving real problems, building reliable systems, and creating long-term value."*
 
 ---
 
-# 🧠 Tech Stack
+## 🚧 Currently Building
+
+- 🏫 **ALRIS School Management Platform** - Enterprise education system
+- 🍔 **KwikChop** - Food delivery & e-commerce platform
+- 📊 **Multi-Company ERP** - Business management suite
+- 🤖 **AI-powered Productivity Tools**
+
+---
+
+# ⭐ Core Technologies
 
 <div align="center">
 
 ### Backend
-
 <img src="https://skillicons.dev/icons?i=laravel,php,mysql,redis"/>
 
----
-
 ### Frontend
-
 <img src="https://skillicons.dev/icons?i=react,ts,tailwind"/>
-
 <img src="https://img.shields.io/badge/Inertia.js-9555E5?style=for-the-badge&logo=inertia&logoColor=white"/>
 
----
-
 ### Infrastructure & Tools
-
 <img src="https://skillicons.dev/icons?i=linux,nginx,git,github,docker,vscode"/>
-
 <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+
+### Core Expertise
+- REST APIs
+- VPS Deployment
+- WebSockets
+- System Architecture
+- Performance Optimization
 
 </div>
 
@@ -77,78 +104,133 @@ I focus on building software that is **Scalable**, **Secure**, **Maintainable**,
 
 ## 🏫 ALRIS School Management System
 
-A modern education platform built for schools, featuring a comprehensive suite of management tools.
+Enterprise-grade education platform built with Laravel and React.
 
-**Features:** Student & Staff Management, Parent Portal, CBT System, Attendance, Finance, Report Cards, Role-Based Access Control, Analytics Dashboard.
+**Key Features:**
+- ✅ 20+ core modules
+- ✅ Role-based permission system
+- ✅ Student, Staff & Parent Management
+- ✅ CBT Examination System
+- ✅ Report card generation
+- ✅ Attendance with QR validation
+- ✅ Financial management
+- ✅ Analytics dashboard
 
-**Tech Stack:** Laravel, React, TypeScript, MySQL.
+**Tech Stack:** Laravel, React, TypeScript, MySQL
 
 ---
 
 ## 🛒 KwikChop
 
-An e-commerce and food delivery platform connecting customers with vendors.
+E-commerce and food delivery platform connecting customers with vendors.
 
-**Features:** Customer Ordering, Vendor Dashboard, Product Management, Cart & Checkout, Order Tracking, Delivery Workflow, Paystack Integration, Admin Dashboard.
+**Key Features:**
+- ✅ Customer ordering system
+- ✅ Vendor dashboard
+- ✅ Product management
+- ✅ Cart & checkout
+- ✅ Order tracking
+- ✅ Delivery workflow
+- ✅ Paystack integration
+- ✅ Admin dashboard
 
-**Tech Stack:** Laravel, React, TypeScript.
+**Tech Stack:** Laravel, React, TypeScript
 
 ---
 
 ## 🏢 Multi-Company ERP System
 
-Enterprise software designed to manage multiple businesses from a single platform.
+Enterprise software for managing multiple businesses from one platform.
 
-**Modules:** Inventory, Finance, HR, Reporting, User Management, Company Isolation.
+**Key Features:**
+- ✅ Inventory management
+- ✅ Financial management
+- ✅ HR management
+- ✅ Reporting & analytics
+- ✅ User management
+- ✅ Company isolation
 
 ---
 
 ## 📍 QR Attendance System
 
-A secure attendance management system leveraging QR codes and geolocation validation.
+Secure attendance management with QR codes and geolocation validation.
+
+**Key Features:**
+- ✅ QR code generation
+- ✅ Geolocation validation
+- ✅ Attendance analytics
+- ✅ Reporting
 
 ---
 
 ## 📦 Inventory & Financial Management System
 
-A comprehensive platform for business operations management.
+Comprehensive business operations platform.
 
-**Includes:** Inventory, Purchases, Sales, Financial Records, and Reporting.
+**Key Features:**
+- ✅ Inventory management
+- ✅ Purchase management
+- ✅ Sales management
+- ✅ Financial records
+- ✅ Reporting
 
 ---
 
 ## 📝 Dynamic Form Builder
 
-A Google Forms–style platform for creating and managing custom forms.
+Google Forms–style platform for custom form creation.
+
+**Key Features:**
+- ✅ Drag-and-drop builder
+- ✅ Multiple field types
+- ✅ Custom validation
+- ✅ Response management
 
 ---
 
 # 💼 Experience
 
-**🟡 Kwikchop — Product Architect, Frontend Designer & Backend Developer**
+<div align="left">
 
-*Present*
+### 🟡 KwikChop
+**Product Architect & Full Stack Engineer**  
+*2026 – Present*
 
-- Designed product architecture and user experience flows.
-- Built frontend interfaces for core platform features.
-- Worked on backend development and API integrations.
-- Focused on scalable architecture and smooth user journeys.
+- Designed product architecture and user experience flows
+- Built frontend interfaces for core platform features
+- Worked on backend development and API integrations
+- Focused on scalable architecture and smooth user journeys
 
-**🟠 Fomacraft — Frontend Developer & Architectural Lead**
+---
 
-*Present*
+### 🟠 Fomacraft
+**Frontend Developer & Architectural Lead**  
+*2025 – Present*
 
-- Built and structured the frontend architecture for Fomacraft.com.
-- Designed scalable systems for digital product delivery.
-- Developed reusable UI components and clean interface systems.
+- Built and structured the frontend architecture
+- Designed scalable systems for digital product delivery
+- Developed reusable UI components and clean interface systems
 
-**🔴 Paylow — Frontend & Backend Developer**
+---
 
-*October 2025 - Present*
+### 🔴 Paylow
+**Frontend & Backend Developer**  
+*October 2025 – Present*
 
-- Built and maintained full-stack features for Paylow.com.ng.
-- Developed wallet, funding, and transaction systems.
-- Designed and implemented both frontend UI and backend APIs.
+- Built and maintained full-stack features
+- Developed wallet, funding, and transaction systems
+- Designed and implemented both frontend UI and backend APIs
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=long-co-de&theme=tokyonight&no-frame=true&row=1"/>
+</p>
 
 ---
 
@@ -165,8 +247,19 @@ A Google Forms–style platform for creating and managing custom forms.
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=long-co-de&theme=tokyonight&hide_border=true&background=00000000"/>
 
 <br/>
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=long-co-de&theme=tokyonight"/>
+
+<br/>
+<br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=long-co-de&theme=tokyo-night&hide_border=true&bg_color=00000000"/>
+
+<br/>
+<br/>
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
 
@@ -174,12 +267,16 @@ A Google Forms–style platform for creating and managing custom forms.
 
 # 🤝 Let's Connect
 
-📧 **Email:** emmanueloyibo74@gmail.com
-
-📱 **Phone:** +234 816 802 6002
-
-🌍 **GitHub:** https://github.com/long-co-de
+📧 **Email:** emmanueloyibo74@gmail.com  
+📱 **Phone:** +234 816 802 6002  
+🌍 **GitHub:** https://github.com/long-co-de  
 
 ---
 
+<div align="center">
+
+### 💡 Building technology that improves operations across Africa
+
 ⭐ Thanks for visiting my profile!
+
+</div>
