@@ -146,6 +146,20 @@ I am currently open to conversations about **full-stack engineering**, **Laravel
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=long-co-de&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=F59E0B" alt="Top programming languages" />
 </div>
 
+<br />
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/F59E0B/long-co-de" alt="GitHub contribution calendar" width="95%" />
+</div>
+
+<div align="center">
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=long-co-de&theme=transparent&hide_border=true&ring=F59E0B&fire=F59E0B&currStreakLabel=7DD3FC" alt="GitHub contribution streak" />
+</div>
+
+<p align="center">
+  <sub><strong>BREAKDOWN</strong>&nbsp;&nbsp; contribution days · current streak · longest streak · total contributions</sub>
+</p>
+
 ## // CONNECT
 
 If you are building something useful and need someone who can think through the product as well as the code, I would be glad to hear from you.
